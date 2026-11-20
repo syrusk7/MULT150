@@ -11,4 +11,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/TIY14.unity
     guid: a2560e2f42a14354ab2341a1881eaaad
+  - enabled: 1
+    path: Assets/Scenes/skupiec_Hour16.unity
+    guid: e06da03411bcb1645a0157039a152667
+  - enabled: 1
+    path: Assets/Scenes/TIY16.unity
+    guid: d0489f4cdab1ad54c90255800106aa47
   m_configObjects: {}
